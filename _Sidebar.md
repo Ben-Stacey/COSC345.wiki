@@ -1,7 +1,28 @@
 <details>
+<summary>Types</summary>
+
+  - [CheatSheet](./CheatSheet)
+  - [GameController](./GameController)
+  - [GameData](./GameData)
+  - [HUDView](./HUDView)
+  - [HomeScreen](./HomeScreen)
+  - [Leaderboards](./Leaderboards)
+  - [Level](./Level)
+  - [MainMenu](./MainMenu)
+  - [TargetView](./TargetView)
+  - [TileView](./TileView)
+  - [ViewController](./ViewController)
+  - [WagerQuizzes](./WagerQuizzes)
+
+</details>
+
+<details>
 <summary>Global Functions</summary>
 
-  - [identity(value:)](./identity\(value_\))
-  - [two()](./two\(\))
+  - [getScreenHeight()](./getScreenHeight\(\))
+  - [getScreenWidth()](./getScreenWidth\(\))
+  - [randomNumber(minX:maxX:)](./randomNumber\(minX_maxX_\))
+  - [setScreenHeight(height:)](./setScreenHeight\(height_\))
+  - [setScreenWidth(width:)](./setScreenWidth\(width_\))
 
 </details>

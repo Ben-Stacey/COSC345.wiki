@@ -1,72 +1,39 @@
-# MainMenu
+# Types
 
-``` swift
-public class MainMenu: UIViewController 
-```
+  - [CheatSheet](./CheatSheet):
+    View Controller for the Cheat Sheet
+  - [GameController](./GameController):
+    Game Controller for the Drag and Drop game
+  - [GameData](./GameData):
+    Stores the score of the player after each game
+  - [HUDView](./HUDView):
+    View Controller for the HUD on the Drag and Drop Game
+  - [TargetView](./TargetView):
+    Class that controlls the targets for the Drag and Drop game
+  - [TileView](./TileView):
+    Class for the tile in the Drag and Drop game
+  - [HomeScreen](./HomeScreen):
+    View Controller for the Home Screen
+  - [Leaderboards](./Leaderboards):
+    View Controller for the Leaderboards
+  - [MainMenu](./MainMenu):
+    View Controller for the Main Menu
+  - [ViewController](./ViewController):
+    View Controller for the minigames
+  - [WagerQuizzes](./WagerQuizzes):
+    View Controller for the Quizzes
+  - [Level](./Level):
+    Struct that finds the data that will be displayed in the Drag and Drop game
 
-## Inheritance
+# Global Functions
 
-`UIViewController`, `UIViewController`
-
-## Methods
-
-### `maoriButtion(_:)`
-
-When the maori button is clicked it stores that and displays it on the screen
-
-``` swift
-@IBAction public func maoriButtion(_ sender: Any) 
-```
-
-#### Parameters
-
-  - any: \[in\] allows method to be sent anything
-
-### `frenchButton(_:)`
-
-When the french button is clicked it stores that and displays it on the screen
-
-``` swift
-@IBAction public func frenchButton(_ sender: Any) 
-```
-
-#### Parameters
-
-  - any: \[in\] allows method to be sent anything
-
-### `spanishButton(_:)`
-
-When the spanish button is clicked it stores that and displays it on the screen
-
-``` swift
-@IBAction public func spanishButton(_ sender: Any) 
-```
-
-#### Parameters
-
-  - any: \[in\] allows method to be sent anything
-
-### `start(_:)`
-
-When the start button is clicked the text that is entered into the textfield it stores that as the name.
-This also checks that the paramters are filled before entering the next screen
-
-``` swift
-@IBAction public func start(_ sender: Any) 
-```
-
-#### Parameters
-
-  - any: \[in\] allows method to be sent anything
-
-### `viewDidLoad()`
-
-``` swift
-public override func viewDidLoad() 
-```
-
-### `getLanguageNum()`
-
-``` swift
-public class func getLanguageNum() -> Int
-```
+  - [randomNumber(minX:​maxX:​)](./randomNumber\(minX_maxX_\)):
+    Randomly generates a number that between the two limits
+  - [getScreenWidth()](./getScreenWidth\(\)):
+    Getter method for ScreenHeight
+  - [setScreenWidth(width:​)](./setScreenWidth\(width_\)):
+    Setter method for ScreenWidth
+  - [getScreenHeight()](./getScreenHeight\(\)):
+    Getter method for ScreenHeight
+  - [setScreenHeight(height:​)](./setScreenHeight\(height_\)):
+    Setter method for ScreenHeight
