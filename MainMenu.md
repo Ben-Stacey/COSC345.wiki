@@ -97,6 +97,14 @@ Loads the View Controller
 public override func viewDidLoad() 
 ```
 
+### `setLanguageNum(l:)`
+
+Setter method for languageNum
+
+``` swift
+public class func setLanguageNum(l: Int)
+```
+
 ### `getLanguageNum()`
 
 Getter method for languageNum
