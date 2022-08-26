@@ -20,8 +20,18 @@
     View Controller for the Main Menu
   - [ViewController](./ViewController):
     View Controller for the minigames
+  - [QuizCollectionViewCell](./QuizCollectionViewCell):
+    Handles the selected option and highlights it so the user can tell they pressed it.
+  - [QuizMenuViewController](./QuizMenuViewController):
+    The view controller for the quiz menu.
+  - [QuizResultViewController](./QuizResultViewController):
+    The view controller for the quiz result screen. Displays result.
+  - [QuizViewController](./QuizViewController):
+    The view controller for the quiz. Also generates the questions and handles the users answers too.
   - [WagerQuizzes](./WagerQuizzes):
     View Controller for the Quizzes
+  - [QuizTests](./QuizTests)
+  - [SelectedOption](./SelectedOption)
   - [Level](./Level):
     Struct that finds the data that will be displayed in the Drag and Drop game
 
