@@ -39,3 +39,15 @@ public override func viewWillAppear(_ animated: Bool)
 #### Parameters
 
   - animates: \[in\] gives the bool for the animation on the view controller
+
+### `getXp()`
+
+``` swift
+public class func getXp() -> Int
+```
+
+### `increaseXp(amount:)`
+
+``` swift
+public class func increaseXp(amount: Int)
+```
