@@ -8,7 +8,7 @@ public class HomeScreen: UIViewController
 
 ## Inheritance
 
-`UIViewController`, `UIViewController`
+`UIViewController`
 
 ## Properties
 
