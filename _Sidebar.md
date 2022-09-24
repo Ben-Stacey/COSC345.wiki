@@ -1,12 +1,10 @@
 <details>
 <summary>Types</summary>
 
-  - [CheatSheet](./CheatSheet)
   - [GameController](./GameController)
   - [GameData](./GameData)
   - [HUDView](./HUDView)
   - [HomeScreen](./HomeScreen)
-  - [Leaderboards](./Leaderboards)
   - [Level](./Level)
   - [MainMenu](./MainMenu)
   - [QuizCollectionViewCell](./QuizCollectionViewCell)

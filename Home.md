@@ -1,7 +1,5 @@
 # Types
 
-  - [CheatSheet](./CheatSheet):
-    View Controller for the Cheat Sheet
   - [GameController](./GameController):
     Game Controller for the Drag and Drop game
   - [GameData](./GameData):
@@ -14,8 +12,6 @@
     Class for the tile in the Drag and Drop game
   - [HomeScreen](./HomeScreen):
     View Controller for the Home Screen
-  - [Leaderboards](./Leaderboards):
-    View Controller for the Leaderboards
   - [MainMenu](./MainMenu):
     View Controller for the Main Menu
   - [ViewController](./ViewController):
