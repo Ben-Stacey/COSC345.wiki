@@ -141,12 +141,12 @@ Getter method for name
 public class func getName() -> String
 ```
 
-### `setName(n:)`
+### `setName(nam:)`
 
 Setter method for name
 
 ``` swift
-public class func setName(n: String)
+public class func setName(nam: String)
 ```
 
 #### Parameters
@@ -161,12 +161,12 @@ Getter method for langSelected
 public class func getLangSelected() -> Bool
 ```
 
-### `setLangSelected(ls:)`
+### `setLangSelected(lang:)`
 
 Setter method for langSelected
 
 ``` swift
-public class func setLangSelected(ls: Bool)
+public class func setLangSelected(lang: Bool)
 ```
 
 #### Parameters
@@ -181,12 +181,12 @@ Getter method for nameSelected
 public class func getNameSelected() -> Bool
 ```
 
-### `setNameSelected(ns:)`
+### `setNameSelected(name:)`
 
 Setter method for nameSelected
 
 ``` swift
-public class func setNameSelected(ns: Bool)
+public class func setNameSelected(name: Bool)
 ```
 
 #### Parameters
