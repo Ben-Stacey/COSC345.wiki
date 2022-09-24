@@ -12,6 +12,7 @@
   - [QuizResultViewController](./QuizResultViewController)
   - [QuizTests](./QuizTests)
   - [QuizViewController](./QuizViewController)
+  - [SeaofWords](./SeaofWords)
   - [SelectedOption](./SelectedOption)
   - [TargetView](./TargetView)
   - [TileView](./TileView)

@@ -24,6 +24,7 @@
     The view controller for the quiz result screen. Displays result.
   - [QuizViewController](./QuizViewController):
     The view controller for the quiz. Also generates the questions and handles the users answers too.
+  - [SeaofWords](./SeaofWords)
   - [WagerQuizzes](./WagerQuizzes):
     View Controller for the Quizzes
   - [QuizTests](./QuizTests)
