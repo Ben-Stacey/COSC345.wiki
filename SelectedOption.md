@@ -1,7 +1,7 @@
 # SelectedOption
 
 ``` swift
-public enum SelectedOption
+public enum SelectedOption 
 ```
 
 ## Enumeration Cases

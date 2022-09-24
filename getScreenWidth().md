@@ -3,5 +3,5 @@
 Getter method for ScreenHeight
 
 ``` swift
-public func getScreenWidth() -> CGFloat
+public func getScreenWidth() -> CGFloat 
 ```

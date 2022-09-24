@@ -73,7 +73,7 @@ Selects option D and highlights it
 Highlights the border of the selected option
 
 ``` swift
-public func changeBorder(selectedOption: SelectedOption)
+public func changeBorder(selectedOption: SelectedOption) 
 ```
 
 #### Parameters
@@ -85,7 +85,7 @@ public func changeBorder(selectedOption: SelectedOption)
 Highlights the view/option
 
 ``` swift
-public func updateBorder(myView: UIView, borderWidth: CGFloat = 0)
+public func updateBorder(myView: UIView, borderWidth: CGFloat = 0) 
 ```
 
 #### Parameters

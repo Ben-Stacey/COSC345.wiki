@@ -3,7 +3,7 @@
 Class for the tile in the Drag and Drop game
 
 ``` swift
-public class TileView:UIImageView
+public class TileView:UIImageView 
 ```
 
 ## Inheritance

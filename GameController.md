@@ -13,5 +13,5 @@ public class GameController
 dealRandomSentence() adds the targets and tiles to the game screen. Adds the strings to the tile on the game
 
 ``` swift
-public func dealRandomSentence()
+public func dealRandomSentence() 
 ```

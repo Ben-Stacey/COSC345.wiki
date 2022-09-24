@@ -43,11 +43,11 @@ public override func viewWillAppear(_ animated: Bool)
 ### `getXp()`
 
 ``` swift
-public class func getXp() -> Int
+public class func getXp() -> Int 
 ```
 
 ### `increaseXp(amount:)`
 
 ``` swift
-public class func increaseXp(amount: Int)
+public class func increaseXp(amount: Int) 
 ```
