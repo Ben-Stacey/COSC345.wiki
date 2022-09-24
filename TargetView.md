@@ -3,7 +3,7 @@
 Class that controlls the targets for the Drag and Drop game
 
 ``` swift
-public class TargetView: UIImageView 
+public class TargetView:UIImageView 
 ```
 
 ## Inheritance

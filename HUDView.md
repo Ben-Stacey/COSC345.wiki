@@ -3,7 +3,7 @@
 View Controller for the HUD on the Drag and Drop Game
 
 ``` swift
-public class HUDView: UIView 
+public class HUDView:UIView 
 ```
 
 ## Inheritance

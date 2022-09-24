@@ -3,7 +3,7 @@
 Setter method for ScreenWidth
 
 ``` swift
-public func setScreenWidth(width: CGFloat) 
+public func setScreenWidth(width:CGFloat) 
 ```
 
 ## Parameters

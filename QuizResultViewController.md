@@ -3,7 +3,7 @@
 The view controller for the quiz result screen. Displays result.
 
 ``` swift
-public class QuizResultViewController: UIViewController 
+public class QuizResultViewController:UIViewController 
 ```
 
 ## Inheritance
@@ -25,7 +25,7 @@ public override func viewDidLoad()
 Navigates to the quiz title when pressed.
 
 ``` swift
-@IBAction public func onClickHome(_ sender: Any) 
+@IBAction public func onClickHome(_ sender:Any) 
 ```
 
 #### Parameters

@@ -1,7 +1,7 @@
 # SeaofWords
 
 ``` swift
-public class SeaofWords: UIViewController 
+public class SeaofWords:UIViewController 
 ```
 
 ## Inheritance

@@ -3,7 +3,7 @@
 The view controller for the quiz menu.
 
 ``` swift
-public class QuizMenuViewController: UIViewController 
+public class QuizMenuViewController:UIViewController 
 ```
 
 ## Inheritance
@@ -25,7 +25,7 @@ public override func viewDidLoad()
 Navigates to the quiz view controller when pressed.
 
 ``` swift
-@IBAction public func onClickPlay(_ sender: Any) 
+@IBAction public func onClickPlay(_ sender:Any) 
 ```
 
 #### Parameters

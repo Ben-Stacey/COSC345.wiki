@@ -3,7 +3,7 @@
 Handles the selected option and highlights it so the user can tell they pressed it.
 
 ``` swift
-public class QuizCollectionViewCell: UICollectionViewCell 
+public class QuizCollectionViewCell:UICollectionViewCell 
 ```
 
 ## Inheritance
@@ -25,7 +25,7 @@ public override func prepareForReuse()
 Selects option A and highlights it
 
 ``` swift
-@IBAction public func onClickOptionA(_ sender: Any) 
+@IBAction public func onClickOptionA(_ sender:Any) 
 ```
 
 #### Parameters
@@ -37,7 +37,7 @@ Selects option A and highlights it
 Selects option B and highlights it
 
 ``` swift
-@IBAction public func onClickOptionB(_ sender: Any) 
+@IBAction public func onClickOptionB(_ sender:Any) 
 ```
 
 #### Parameters
@@ -49,7 +49,7 @@ Selects option B and highlights it
 Selects option C and highlights it
 
 ``` swift
-@IBAction public func onClickOptionC(_ sender: Any) 
+@IBAction public func onClickOptionC(_ sender:Any) 
 ```
 
 #### Parameters
@@ -61,7 +61,7 @@ Selects option C and highlights it
 Selects option D and highlights it
 
 ``` swift
-@IBAction public func onClickOptionD(_ sender: Any) 
+@IBAction public func onClickOptionD(_ sender:Any) 
 ```
 
 #### Parameters
@@ -73,7 +73,7 @@ Selects option D and highlights it
 Highlights the border of the selected option
 
 ``` swift
-public func changeBorder(selectedOption: SelectedOption) 
+public func changeBorder(selectedOption:SelectedOption) 
 ```
 
 #### Parameters

@@ -3,7 +3,7 @@
 View Controller for the Home Screen
 
 ``` swift
-public class HomeScreen: UIViewController 
+public class HomeScreen:UIViewController 
 ```
 
 ## Inheritance
@@ -15,7 +15,7 @@ public class HomeScreen: UIViewController
 ### `welcomeLabel`
 
 ``` swift
-@IBOutlet public weak var welcomeLabel: UILabel!
+@IBOutlet public weak var welcomeLabel:UILabel!
 ```
 
 ## Methods
@@ -33,7 +33,7 @@ public override func viewDidLoad()
 Removes the back button from the top of the view controller
 
 ``` swift
-public override func viewWillAppear(_ animated: Bool) 
+public override func viewWillAppear(_ animated:Bool) 
 ```
 
 #### Parameters
@@ -49,5 +49,5 @@ public class func getXp() -> Int
 ### `increaseXp(amount:)`
 
 ``` swift
-public class func increaseXp(amount: Int) 
+public class func increaseXp(amount:Int) 
 ```

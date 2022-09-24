@@ -3,7 +3,7 @@
 View Controller for the Quizzes
 
 ``` swift
-public class WagerQuizzes: UIViewController 
+public class WagerQuizzes:UIViewController 
 ```
 
 ## Inheritance

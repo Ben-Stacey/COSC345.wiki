@@ -3,7 +3,7 @@
 View Controller for the Main Menu
 
 ``` swift
-public class MainMenu: UIViewController 
+public class MainMenu:UIViewController 
 ```
 
 ## Inheritance
@@ -17,7 +17,7 @@ public class MainMenu: UIViewController
 Declarations for UI elements
 
 ``` swift
-@IBOutlet public weak var label: UILabel!
+@IBOutlet public weak var label:UILabel!
 ```
 
 #### Parameters
@@ -29,13 +29,13 @@ Declarations for UI elements
 ### `textfield`
 
 ``` swift
-@IBOutlet public weak var textfield: UITextField!
+@IBOutlet public weak var textfield:UITextField!
 ```
 
 ### `start`
 
 ``` swift
-@IBOutlet public weak var start: UIButton!
+@IBOutlet public weak var start:UIButton!
 ```
 
 ## Methods
@@ -45,7 +45,7 @@ Declarations for UI elements
 When the maori button is clicked it stores that and displays it on the screen
 
 ``` swift
-@IBAction public func maoriButtion(_ sender: Any) 
+@IBAction public func maoriButtion(_ sender:Any) 
 ```
 
 #### Parameters
@@ -57,7 +57,7 @@ When the maori button is clicked it stores that and displays it on the screen
 When the french button is clicked it stores that and displays it on the screen
 
 ``` swift
-@IBAction public func frenchButton(_ sender: Any) 
+@IBAction public func frenchButton(_ sender:Any) 
 ```
 
 #### Parameters
@@ -69,7 +69,7 @@ When the french button is clicked it stores that and displays it on the screen
 When the spanish button is clicked it stores that and displays it on the screen
 
 ``` swift
-@IBAction public func spanishButton(_ sender: Any) 
+@IBAction public func spanishButton(_ sender:Any) 
 ```
 
 #### Parameters
@@ -82,7 +82,7 @@ When the start button is clicked the text that is entered into the textfield it 
 This also checks that the paramters are filled before entering the next screen
 
 ``` swift
-@IBAction public func start(_ sender: Any) 
+@IBAction public func start(_ sender:Any) 
 ```
 
 #### Parameters
@@ -102,7 +102,7 @@ public override func viewDidLoad()
 Setter method for languageNum
 
 ``` swift
-public class func setLanguageNum(l: Int) 
+public class func setLanguageNum(l:Int) 
 ```
 
 ### `getLanguageNum()`
@@ -126,7 +126,7 @@ public class func getLanguage() -> String
 Setter method for language
 
 ``` swift
-public class func setLanguage(lang: String) 
+public class func setLanguage(lang:String) 
 ```
 
 #### Parameters
@@ -146,7 +146,7 @@ public class func getName() -> String
 Setter method for name
 
 ``` swift
-public class func setName(nam: String)
+public class func setName(nam:String)
 ```
 
 #### Parameters
@@ -166,7 +166,7 @@ public class func getLangSelected() -> Bool
 Setter method for langSelected
 
 ``` swift
-public class func setLangSelected(lang: Bool)
+public class func setLangSelected(lang:Bool)
 ```
 
 #### Parameters
@@ -186,7 +186,7 @@ public class func getNameSelected() -> Bool
 Setter method for nameSelected
 
 ``` swift
-public class func setNameSelected(name: Bool)
+public class func setNameSelected(name:Bool)
 ```
 
 #### Parameters
