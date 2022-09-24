@@ -3,7 +3,7 @@
 Setter method for ScreenHeight
 
 ``` swift
-public func setScreenHeight(height:CGFloat) 
+public func setScreenHeight(height: CGFloat) 
 ```
 
 ## Parameters

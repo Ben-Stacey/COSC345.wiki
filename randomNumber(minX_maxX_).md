@@ -3,7 +3,7 @@
 Randomly generates a number that between the two limits
 
 ``` swift
-public func randomNumber(minX:UInt32, maxX:UInt32) -> Int 
+public func randomNumber(minX: UInt32, maxX: UInt32) -> Int 
 ```
 
 ## Parameters

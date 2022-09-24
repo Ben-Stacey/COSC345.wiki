@@ -3,7 +3,7 @@
 Class for the tile in the Drag and Drop game
 
 ``` swift
-public class TileView:UIImageView 
+public class TileView: UIImageView 
 ```
 
 ## Inheritance
@@ -17,7 +17,7 @@ public class TileView:UIImageView
 Init shouldnt be called and if it is diaplays the fatal error
 
 ``` swift
-public required init(coder aDecorder:NSCoder) 
+public required init(coder aDecorder: NSCoder) 
 ```
 
 ### `init(letter:sideLength:)`
@@ -25,7 +25,7 @@ public required init(coder aDecorder:NSCoder)
 This init function displays the tile with the letter inside of it
 
 ``` swift
-public init(letter:Character, sideLength:CGFloat) 
+public init(letter: Character, sideLength: CGFloat) 
 ```
 
 #### Parameters

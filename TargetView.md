@@ -3,7 +3,7 @@
 Class that controlls the targets for the Drag and Drop game
 
 ``` swift
-public class TargetView:UIImageView 
+public class TargetView: UIImageView 
 ```
 
 ## Inheritance
@@ -17,7 +17,7 @@ public class TargetView:UIImageView
 Init shouldnt be called and if it is diaplays the fatal error
 
 ``` swift
-public required init(coder aDecoder:NSCoder) 
+public required init(coder aDecoder: NSCoder) 
 ```
 
 ### `init(letter:sideLength:)`
@@ -25,7 +25,7 @@ public required init(coder aDecoder:NSCoder)
 This init function displays the empty tile that the user will drag the string into
 
 ``` swift
-public init(letter:Character, sideLength:CGFloat) 
+public init(letter: Character, sideLength: CGFloat) 
 ```
 
 #### Parameters

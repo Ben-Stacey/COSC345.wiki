@@ -3,7 +3,7 @@
 View Controller for the minigames
 
 ``` swift
-public class ViewController:UIViewController 
+public class ViewController: UIViewController 
 ```
 
 ## Inheritance
@@ -17,7 +17,7 @@ public class ViewController:UIViewController
 Creates an instance of the game to be played
 
 ``` swift
-public required init(coder aDecorder:NSCoder) 
+public required init(coder aDecorder: NSCoder) 
 ```
 
 #### Parameters

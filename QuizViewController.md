@@ -62,7 +62,7 @@ Goes to the next question if the user has selected an answer. Throws error if no
 Returns number of questions.
 
 ``` swift
-public func collectionView(_ collectionView:UICollectionView, numberOfItemsInSection section:Int) -> Int 
+public func collectionView(_ collectionView: UICollectionView, numberOfItemsInSection section: Int) -> Int 
 ```
 
 #### Parameters
@@ -79,7 +79,7 @@ public func collectionView(_ collectionView:UICollectionView, numberOfItemsInSec
 Sets up the collection view cells to be displayed correctly
 
 ``` swift
-public func collectionView(_ collectionView:UICollectionView, cellForItemAt indexPath:IndexPath) -> UICollectionViewCell 
+public func collectionView(_ collectionView: UICollectionView, cellForItemAt indexPath: IndexPath) -> UICollectionViewCell 
 ```
 
 #### Parameters
@@ -96,7 +96,7 @@ public func collectionView(_ collectionView:UICollectionView, cellForItemAt inde
 Returns a CGsize with collectionView width and height.
 
 ``` swift
-public func collectionView(_ collectionView:UICollectionView, layout collectionViewLayout:UICollectionViewLayout, sizeForItemAt indexPath:IndexPath) -> CGSize 
+public func collectionView(_ collectionView: UICollectionView, layout collectionViewLayout: UICollectionViewLayout, sizeForItemAt indexPath: IndexPath) -> CGSize 
 ```
 
 #### Parameters
@@ -114,7 +114,7 @@ public func collectionView(_ collectionView:UICollectionView, layout collectionV
 Sets up the collection view cells to be displayed correctly
 
 ``` swift
-public func collectionView(_ collectionView:UICollectionView, layout collectionViewLayout:UICollectionViewLayout, minimumLineSpacingForSectionAt section:Int) -> CGFloat 
+public func collectionView(_ collectionView: UICollectionView, layout collectionViewLayout: UICollectionViewLayout, minimumLineSpacingForSectionAt section: Int) -> CGFloat 
 ```
 
 #### Parameters
@@ -132,7 +132,7 @@ public func collectionView(_ collectionView:UICollectionView, layout collectionV
 Sets up the collection view cells to be displayed correctly
 
 ``` swift
-public func collectionView(_ collectionView:UICollectionView, layout collectionViewLayout:UICollectionViewLayout, minimumInteritemSpacingForSectionAt section:Int) -> CGFloat 
+public func collectionView(_ collectionView: UICollectionView, layout collectionViewLayout: UICollectionViewLayout, minimumInteritemSpacingForSectionAt section: Int) -> CGFloat 
 ```
 
 #### Parameters
