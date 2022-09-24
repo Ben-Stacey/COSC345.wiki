@@ -3,7 +3,7 @@
 View Controller for the Home Screen
 
 ``` swift
-public class HomeScreen:UIViewController 
+public class HomeScreen: UIViewController 
 ```
 
 ## Inheritance

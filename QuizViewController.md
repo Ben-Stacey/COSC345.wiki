@@ -3,7 +3,7 @@
 The view controller for the quiz. Also generates the questions and handles the users answers too.
 
 ``` swift
-public class QuizViewController:UIViewController 
+public class QuizViewController: UIViewController 
 ```
 
 ## Inheritance
@@ -26,7 +26,7 @@ public override func viewDidLoad()
 Hides navigation bar
 
 ``` swift
-public override func viewWillAppear(_ animated:Bool) 
+public override func viewWillAppear(_ animated: Bool) 
 ```
 
 #### Parameters
@@ -38,7 +38,7 @@ public override func viewWillAppear(_ animated:Bool)
 Navigates to the quiz title when pressed.
 
 ``` swift
-@IBAction public func onClickExit(_ sender:Any) 
+@IBAction public func onClickExit(_ sender: Any) 
 ```
 
 #### Parameters
@@ -50,7 +50,7 @@ Navigates to the quiz title when pressed.
 Goes to the next question if the user has selected an answer. Throws error if not.
 
 ``` swift
-@IBAction public func onClickNext(_ sender:Any) 
+@IBAction public func onClickNext(_ sender: Any) 
 ```
 
 #### Parameters
