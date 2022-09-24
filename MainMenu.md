@@ -102,7 +102,7 @@ public override func viewDidLoad()
 Setter method for languageNum
 
 ``` swift
-public class func setLanguageNum(l: Int)
+public class func setLanguageNum(l: Int) 
 ```
 
 ### `getLanguageNum()`
@@ -110,7 +110,7 @@ public class func setLanguageNum(l: Int)
 Getter method for languageNum
 
 ``` swift
-public class func getLanguageNum() -> Int
+public class func getLanguageNum() -> Int 
 ```
 
 ### `getLanguage()`
@@ -118,7 +118,7 @@ public class func getLanguageNum() -> Int
 Getter method for language
 
 ``` swift
-public class func getLanguage() -> String
+public class func getLanguage() -> String 
 ```
 
 ### `setLanguage(lang:)`
@@ -126,7 +126,7 @@ public class func getLanguage() -> String
 Setter method for language
 
 ``` swift
-public class func setLanguage(lang: String)
+public class func setLanguage(lang: String) 
 ```
 
 #### Parameters
@@ -138,7 +138,7 @@ public class func setLanguage(lang: String)
 Getter method for name
 
 ``` swift
-public class func getName() -> String
+public class func getName() -> String 
 ```
 
 ### `setName(nam:)`
