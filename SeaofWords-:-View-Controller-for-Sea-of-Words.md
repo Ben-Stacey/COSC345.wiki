@@ -66,3 +66,13 @@ The method that checks what the currently selected language is and  displays ele
   func updateQuestion(){
 }
 ```
+
+### 'restartQuiz'
+
+The method responsible for allowig the user to restart the quiz, clears current progressa and score by setting the variables score and questionNumber to 0 and calls the method
+updateQuestions()
+
+``` swift
+  func restartQuiz(){
+}
+```
