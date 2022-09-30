@@ -28,6 +28,7 @@
   - [WagerQuizzes](./WagerQuizzes):
     View Controller for the Quizzes
   - [QuizTests](./QuizTests)
+  - [SeaofWordsTests](./SeaofWordsTests)
   - [SelectedOption](./SelectedOption)
   - [Level](./Level):
     Struct that finds the data that will be displayed in the Drag and Drop game

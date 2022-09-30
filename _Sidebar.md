@@ -13,6 +13,7 @@
   - [QuizTests](./QuizTests)
   - [QuizViewController](./QuizViewController)
   - [SeaofWords](./SeaofWords)
+  - [SeaofWordsTests](./SeaofWordsTests)
   - [SelectedOption](./SelectedOption)
   - [TargetView](./TargetView)
   - [TileView](./TileView)
