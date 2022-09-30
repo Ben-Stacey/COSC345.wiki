@@ -1,5 +1,7 @@
 # SeaofWords
 
+View Controller for Sea of Words Minigame
+
 ``` swift
 public class SeaofWords: UIViewController 
 ```
