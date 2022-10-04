@@ -16,10 +16,10 @@ public class SeaofWordsTests: XCTestCase
 public func doesQuestionUpdate()
 ```
 
-### `doesUiUpdate()`
+### `doesScoreWork()`
 
 ``` swift
-public func doesUiUpdate()
+public func doesScoreWork()
 ```
 
 ### `setUpWithError()`
