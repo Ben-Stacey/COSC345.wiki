@@ -23,6 +23,13 @@
 </details>
 
 <details>
+<summary>Global Variables</summary>
+
+  - [totalScore](./totalScore)
+
+</details>
+
+<details>
 <summary>Global Functions</summary>
 
   - [getScreenHeight()](./getScreenHeight\(\))

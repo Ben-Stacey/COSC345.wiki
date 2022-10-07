@@ -45,3 +45,7 @@
     Getter method for ScreenHeight
   - [setScreenHeight(height:​)](./setScreenHeight\(height_\)):
     Setter method for ScreenHeight
+
+# Global Variables
+
+  - [totalScore](./totalScore)

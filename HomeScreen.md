@@ -51,3 +51,9 @@ public class func getXp() -> Int
 ``` swift
 public class func increaseXp(amount: Int) 
 ```
+
+### `getScore()`
+
+``` swift
+public class func getScore() -> Int
+```
