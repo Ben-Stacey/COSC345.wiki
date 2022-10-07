@@ -32,3 +32,17 @@ public init(letter: Character, sideLength: CGFloat)
 
   - Letter: \[in\] the string that will be dragged into it
   - sideLength: \[in\] the length of the tile
+
+## Properties
+
+### `letter`
+
+``` swift
+var letter: Character
+```
+
+### `isMatched`
+
+``` swift
+var isMatched: Bool = false
+```

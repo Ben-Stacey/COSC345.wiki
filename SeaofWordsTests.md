@@ -8,6 +8,14 @@ public class SeaofWordsTests: XCTestCase
 
 `XCTestCase`
 
+## Properties
+
+### `seaofWordsSubject`
+
+``` swift
+var seaofWordsSubject : SeaofWords!
+```
+
 ## Methods
 
 ### `doesQuestionUpdate()`

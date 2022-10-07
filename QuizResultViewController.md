@@ -10,6 +10,20 @@ public class QuizResultViewController: UIViewController
 
 `UIViewController`
 
+## Properties
+
+### `resultLabel`
+
+``` swift
+@IBOutlet weak var resultLabel: UILabel!
+```
+
+### `result`
+
+``` swift
+var result = 0
+```
+
 ## Methods
 
 ### `viewDidLoad()`

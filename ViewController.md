@@ -24,6 +24,14 @@ public required init(coder aDecorder: NSCoder)
 
   - NSCoder: \[in\]declares the interface used by concrete subclasses to transfer objects and other values between memory
 
+## Properties
+
+### `language`
+
+``` swift
+var language = ""
+```
+
 ## Methods
 
 ### `viewDidLoad()`

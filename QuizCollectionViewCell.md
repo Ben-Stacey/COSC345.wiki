@@ -10,6 +10,74 @@ public class QuizCollectionViewCell: UICollectionViewCell
 
 `UICollectionViewCell`
 
+## Properties
+
+### `questionLabel`
+
+``` swift
+@IBOutlet weak var questionLabel: UILabel!
+```
+
+### `option1`
+
+``` swift
+@IBOutlet weak var option1: UILabel!
+```
+
+### `option2`
+
+``` swift
+@IBOutlet weak var option2: UILabel!
+```
+
+### `option3`
+
+``` swift
+@IBOutlet weak var option3: UILabel!
+```
+
+### `option4`
+
+``` swift
+@IBOutlet weak var option4: UILabel!
+```
+
+### `optionA`
+
+``` swift
+@IBOutlet weak var optionA: UIControl!
+```
+
+### `optionB`
+
+``` swift
+@IBOutlet weak var optionB: UIControl!
+```
+
+### `optionC`
+
+``` swift
+@IBOutlet weak var optionC: UIControl!
+```
+
+### `optionD`
+
+``` swift
+@IBOutlet weak var optionD: UIControl!
+```
+
+### `setValues`
+
+``` swift
+var setValues: Question? 
+```
+
+### `selectedOption`
+
+``` swift
+var selectedOption:((_ selectedAnswer: Bool) -> Void)?
+```
+
 ## Methods
 
 ### `prepareForReuse()`

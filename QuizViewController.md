@@ -10,6 +10,62 @@ public class QuizViewController: UIViewController
 
 `UICollectionViewDataSource`, `UICollectionViewDelegate`, `UICollectionViewDelegateFlowLayout`, `UIViewController`
 
+## Properties
+
+### `collectionView`
+
+``` swift
+@IBOutlet weak var collectionView: UICollectionView!
+```
+
+### `progressBar`
+
+``` swift
+@IBOutlet weak var progressBar: UIView!
+```
+
+### `viewModel`
+
+``` swift
+var viewModel 
+```
+
+### `questions`
+
+``` swift
+var questions: [Question] = []
+```
+
+### `answerSelected`
+
+``` swift
+var answerSelected = false
+```
+
+### `isCorrectAnswer`
+
+``` swift
+var isCorrectAnswer = false
+```
+
+### `points`
+
+``` swift
+var points = 0
+```
+
+### `index`
+
+``` swift
+var index = 0
+```
+
+### `questionNums`
+
+``` swift
+var questionNums: [Int] = []
+```
+
 ## Methods
 
 ### `viewDidLoad()`

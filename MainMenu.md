@@ -1,9 +1,7 @@
 # MainMenu
 
-View Controller for the Main Menu
-
 ``` swift
-public class MainMenu: UIViewController 
+class MainMenu: UIViewController 
 ```
 
 ## Inheritance
@@ -36,6 +34,30 @@ Declarations for UI elements
 
 ``` swift
 @IBOutlet public weak var start: UIButton!
+```
+
+### `language`
+
+``` swift
+var language = ""
+```
+
+### `name`
+
+``` swift
+var name = ""
+```
+
+### `label`
+
+``` swift
+@IBOutlet weak var label: UILabel!
+```
+
+### `textfield`
+
+``` swift
+@IBOutlet weak var textfield: UITextField!
 ```
 
 ## Methods
@@ -192,3 +214,33 @@ public class func setNameSelected(name:Bool)
 #### Parameters
 
   - ns: \[in\] sends the name bool
+
+### `maoriButton(_:)`
+
+``` swift
+@IBAction func maoriButton(_ sender: Any) 
+```
+
+### `frenchButton(_:)`
+
+``` swift
+@IBAction func frenchButton(_ sender: Any) 
+```
+
+### `spanishButton(_:)`
+
+``` swift
+@IBAction func spanishButton(_ sender: Any) 
+```
+
+### `startButton(_:)`
+
+``` swift
+@IBAction func startButton(_ sender: Any) 
+```
+
+### `viewDidLoad()`
+
+``` swift
+override func viewDidLoad() 
+```

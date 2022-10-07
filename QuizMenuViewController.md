@@ -10,6 +10,20 @@ public class QuizMenuViewController: UIViewController
 
 `UIViewController`
 
+## Properties
+
+### `playButton`
+
+``` swift
+@IBOutlet weak var playButton: UIButton! 
+```
+
+### `backButton`
+
+``` swift
+@IBOutlet weak var backButton:UIButton! 
+```
+
 ## Methods
 
 ### `viewDidLoad()`

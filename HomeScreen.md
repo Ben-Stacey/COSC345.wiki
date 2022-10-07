@@ -18,6 +18,12 @@ public class HomeScreen: UIViewController
 @IBOutlet public weak var welcomeLabel: UILabel!
 ```
 
+### `levelLabel`
+
+``` swift
+@IBOutlet weak var levelLabel: UILabel!
+```
+
 ## Methods
 
 ### `viewDidLoad()`

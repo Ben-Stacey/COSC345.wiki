@@ -6,6 +6,20 @@ Game Controller for the Drag and Drop game
 public class GameController 
 ```
 
+## Properties
+
+### `gameView`
+
+``` swift
+var gameView: UIView!
+```
+
+### `level`
+
+``` swift
+var level: Level!
+```
+
 ## Methods
 
 ### `dealRandomSentence()`

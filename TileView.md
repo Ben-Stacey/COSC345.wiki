@@ -33,6 +33,20 @@ public init(letter: Character, sideLength: CGFloat)
   - Letter: \[in\] the string that will be displayed on the tile
   - sideLength: \[in\] the length of the tile
 
+## Properties
+
+### `letter`
+
+``` swift
+var letter: Character
+```
+
+### `isMatched`
+
+``` swift
+var isMatched: Bool = false
+```
+
 ## Methods
 
 ### `randomize()`
