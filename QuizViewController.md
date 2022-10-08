@@ -24,6 +24,12 @@ public class QuizViewController: UIViewController
 @IBOutlet weak var progressBar: UIView!
 ```
 
+### `scoreLabel`
+
+``` swift
+@IBOutlet weak var scoreLabel: UILabel!
+```
+
 ### `viewModel`
 
 ``` swift
@@ -51,7 +57,7 @@ var isCorrectAnswer = false
 ### `points`
 
 ``` swift
-var points = 0
+var points: Int = 0
 ```
 
 ### `index`
