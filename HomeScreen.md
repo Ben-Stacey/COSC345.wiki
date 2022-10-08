@@ -48,17 +48,27 @@ public override func viewWillAppear(_ animated: Bool)
 
 ### `getXp()`
 
+Gets the Users xp number
+
 ``` swift
 public class func getXp() -> Int 
 ```
 
 ### `increaseXp(amount:)`
 
+Increases xp by the amount parameter
+
 ``` swift
 public class func increaseXp(amount: Int) 
 ```
 
+#### Parameters
+
+  - amount: the amount to increase xp by
+
 ### `getScore()`
+
+Gets the users total score for the leaderboard.
 
 ``` swift
 public class func getScore() -> Int

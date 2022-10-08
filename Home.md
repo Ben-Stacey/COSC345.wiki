@@ -35,7 +35,8 @@
     The view controller for the quiz. Also generates the questions and handles the users answers too.
   - [SceneDelegate](./SceneDelegate)
   - [SeaofWords](./SeaofWords)
-  - [SettingsViewController](./SettingsViewController)
+  - [SettingsViewController](./SettingsViewController):
+    View Controller for Settings
   - [PlayerTableViewController](./PlayerTableViewController):
     View Controller for the table
   - [MainMenu](./MainMenu)
